@@ -138,9 +138,3 @@ jupyter notebook notebook/3d_generative_exploration.ipynb
 - [ ] Mesh post-processing and smoothing
 
 ---
-
-## Author
-
-**Fatin Ishraq** 
-
-[![GitHub](https://img.shields.io/badge/GitHub-FatinIshraq-black?logo=github)](https://github.com/FatinIshraq)
